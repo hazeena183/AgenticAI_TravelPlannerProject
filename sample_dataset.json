@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "source": "Curated classroom sample dataset (illustrative values, not live prices or verified opening hours)",
+  "as_of": "2026-12-02",
+  "currency": "EUR"
+ },
+ "destinations": {
+  "Lisbon": {
+   "rates": {
+    "stay_per_room_night": 95,
+    "food_pp_day": 38,
+    "transport_pp_day": 7
+   },
+   "travel_minutes": {
+    "Alfama|Baixa": 15,
+    "Alfama|Belem": 35,
+    "Baixa|Belem": 30,
+    "Baixa|Bairro Alto": 15,
+    "Alfama|Bairro Alto": 25,
+    "Belem|Bairro Alto": 35
+   },
+   "attractions": [
+    {"id": "L01", "name": "Castelo de Sao Jorge", "category": "history", "area": "Alfama", "cost_pp": 15, "duration_min": 120, "opens": "09:00", "closes": "21:00", "accessible": false},
+    {"id": "L02", "name": "Alfama Viewpoints Walk", "category": "culture", "area": "Alfama", "cost_pp": 0, "duration_min": 60, "opens": null, "closes": null, "accessible": null},
+    {"id": "L03", "name": "Fado Museum", "category": "culture", "area": "Alfama", "cost_pp": 10, "duration_min": 75, "opens": "10:00", "closes": "18:00", "accessible": true},
+    {"id": "L04", "name": "Food Hall Tasting", "category": "food", "area": "Baixa", "cost_pp": 30, "duration_min": 90, "opens": "10:00", "closes": "23:00", "accessible": true},
+    {"id": "L05", "name": "Commerce Square and Arch", "category": "history", "area": "Baixa", "cost_pp": 5, "duration_min": 60, "opens": "09:00", "closes": "19:00", "accessible": true},
+    {"id": "L06", "name": "Custard Tart Class", "category": "food", "area": "Baixa", "cost_pp": 35, "duration_min": 90, "opens": "10:00", "closes": "17:00", "accessible": true},
+    {"id": "L07", "name": "Jeronimos Monastery", "category": "history", "area": "Belem", "cost_pp": 12, "duration_min": 100, "opens": "10:00", "closes": "17:30", "accessible": true},
+    {"id": "L08", "name": "Belem Tower", "category": "history", "area": "Belem", "cost_pp": 8, "duration_min": 60, "opens": "10:00", "closes": "17:00", "accessible": false},
+    {"id": "L09", "name": "Riverside Park Stroll", "category": "nature", "area": "Belem", "cost_pp": 0, "duration_min": 90, "opens": null, "closes": null, "accessible": true},
+    {"id": "L10", "name": "Fado Dinner Show", "category": "nightlife", "area": "Bairro Alto", "cost_pp": 55, "duration_min": 120, "opens": "19:00", "closes": "23:30", "accessible": true}
+   ],
+   "currency": "EUR"
+  },
+  "Porto": {
+   "rates": {
+    "stay_per_room_night": 80,
+    "food_pp_day": 32,
+    "transport_pp_day": 6
+   },
+   "travel_minutes": {
+    "Ribeira|Gaia": 15,
+    "Ribeira|Centro": 15,
+    "Centro|Gaia": 25
+   },
+   "attractions": [
+    {"id": "P01", "name": "Ribeira Waterfront Walk", "category": "culture", "area": "Ribeira", "cost_pp": 0, "duration_min": 90, "opens": null, "closes": null, "accessible": true},
+    {"id": "P02", "name": "Port Cellar Tasting", "category": "food", "area": "Gaia", "cost_pp": 20, "duration_min": 90, "opens": "10:00", "closes": "18:00", "accessible": true},
+    {"id": "P03", "name": "Station Tile Panels", "category": "history", "area": "Centro", "cost_pp": 0, "duration_min": 30, "opens": null, "closes": null, "accessible": true},
+    {"id": "P04", "name": "Historic Bookshop", "category": "culture", "area": "Centro", "cost_pp": 10, "duration_min": 45, "opens": "09:30", "closes": "19:00", "accessible": false},
+    {"id": "P05", "name": "Covered Market Visit", "category": "food", "area": "Centro", "cost_pp": 12, "duration_min": 60, "opens": "08:00", "closes": "20:00", "accessible": true}
+   ],
+   "currency": "EUR"
+  },
+  "New York": {
+   "currency": "USD",
+   "rates": {
+    "stay_per_room_night": 320,
+    "food_pp_day": 85,
+    "transport_pp_day": 12
+   },
+   "travel_minutes": {
+    "Lower Manhattan|Lower East Side": 15,
+    "Lower Manhattan|Chelsea": 25,
+    "Lower Manhattan|Midtown": 30,
+    "Lower Manhattan|Theater District": 30,
+    "Lower Manhattan|Upper East Side": 40,
+    "Lower Manhattan|Central Park": 40,
+    "Lower East Side|Midtown": 25,
+    "Lower East Side|Chelsea": 25,
+    "Midtown|Chelsea": 15,
+    "Midtown|Theater District": 10,
+    "Midtown|Central Park": 15,
+    "Midtown|Upper East Side": 20,
+    "Central Park|Upper East Side": 15,
+    "Chelsea|Theater District": 15,
+    "Chelsea|Central Park": 25
+   },
+   "attractions": [
+    {"id": "N01", "name": "Statue of Liberty and Ellis Island", "category": "history", "area": "Lower Manhattan", "cost_pp": 25, "duration_min": 240, "opens": "09:00", "closes": "17:00", "accessible": true},
+    {"id": "N02", "name": "9/11 Memorial Plaza", "category": "history", "area": "Lower Manhattan", "cost_pp": 0, "duration_min": 60, "opens": null, "closes": null, "accessible": true},
+    {"id": "N03", "name": "Tenement Museum Tour", "category": "history", "area": "Lower East Side", "cost_pp": 30, "duration_min": 90, "opens": "10:00", "closes": "18:00", "accessible": false},
+    {"id": "N04", "name": "Metropolitan Museum of Art", "category": "culture", "area": "Upper East Side", "cost_pp": 30, "duration_min": 180, "opens": "10:00", "closes": "17:00", "accessible": true},
+    {"id": "N05", "name": "Central Park Walk", "category": "nature", "area": "Central Park", "cost_pp": 0, "duration_min": 90, "opens": null, "closes": null, "accessible": true},
+    {"id": "N06", "name": "Grand Central Terminal Tour", "category": "history", "area": "Midtown", "cost_pp": 0, "duration_min": 45, "opens": "08:00", "closes": "20:00", "accessible": true},
+    {"id": "N07", "name": "Chelsea Market Tasting", "category": "food", "area": "Chelsea", "cost_pp": 35, "duration_min": 90, "opens": "09:00", "closes": "21:00", "accessible": true},
+    {"id": "N08", "name": "Broadway Show", "category": "nightlife", "area": "Theater District", "cost_pp": 120, "duration_min": 150, "opens": "19:00", "closes": "23:00", "accessible": true},
+    {"id": "N09", "name": "High Line Walk", "category": "nature", "area": "Chelsea", "cost_pp": 0, "duration_min": 75, "opens": null, "closes": null, "accessible": true},
+    {"id": "N10", "name": "Empire State Observatory", "category": "culture", "area": "Midtown", "cost_pp": 44, "duration_min": 75, "opens": "10:00", "closes": "23:00", "accessible": true}
+   ]
+  }
+ }
+}

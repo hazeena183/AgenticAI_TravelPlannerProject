@@ -1,0 +1,26 @@
+TRIP PLAN: Lisbon, 3 day(s), 2 traveler(s)
+Status: APPROVED by user
+Facts retrieved from: Curated classroom sample dataset (illustrative values, not live prices or verified opening hours) (as of 2026-12-02). Schedules and the lunch break are generated suggestions.
+All costs are ESTIMATES in EUR, not live prices. Nothing is booked or paid.
+
+Day 1
+  09:00-11:00  [L01] Castelo de Sao Jorge (Alfama), est. 30.00 EUR; hours 09:00-21:00
+  11:15-12:15  [L05] Commerce Square and Arch (Baixa), est. 10.00 EUR; hours 09:00-19:00
+Day 2
+  10:00-11:40  [L07] Jeronimos Monastery (Belem), est. 24.00 EUR; hours 10:00-17:30
+  11:50-12:50  [L08] Belem Tower (Belem), est. 16.00 EUR; hours 10:00-17:00
+Day 3
+  (nothing planned)
+
+Cost estimate
+  Stay: 190.00 EUR  (1 room x 2 night(s) x 95)
+  Food: 228.00 EUR  (2 traveler(s) x 3 day(s) x 38)
+  Local transport: 42.00 EUR  (2 x 3 day(s) x 7)
+  Activity: Castelo de Sao Jorge: 30.00 EUR  (2 x 15)
+  Activity: Commerce Square and Arch: 10.00 EUR  (2 x 5)
+  Activity: Jeronimos Monastery: 24.00 EUR  (2 x 12)
+  Activity: Belem Tower: 16.00 EUR  (2 x 8)
+  TOTAL: 540.00 EUR  (budget 2000.00)
+
+Validation
+  [WARNING] Day 3 has no activities.

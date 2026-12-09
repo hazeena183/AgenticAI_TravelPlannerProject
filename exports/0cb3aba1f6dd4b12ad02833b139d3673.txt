@@ -1,0 +1,25 @@
+TRIP PLAN: New York, 2 day(s), 3 traveler(s)
+Status: APPROVED by user
+Facts retrieved from: Curated classroom sample dataset (illustrative values, not live prices or verified opening hours) (as of 2026-12-02). Schedules and the lunch break are generated suggestions.
+All costs are ESTIMATES in USD, not live prices. Nothing is booked or paid.
+
+Day 1
+  09:00-10:00  [N02] 9/11 Memorial Plaza (Lower Manhattan), est. 0.00 USD; hours unknown
+  10:15-11:45  [N03] Tenement Museum Tour (Lower East Side), est. 90.00 USD; hours 10:00-18:00
+Day 2
+  09:00-09:45  [N06] Grand Central Terminal Tour (Midtown), est. 0.00 USD; hours 08:00-20:00
+  10:15-14:15  [N01] Statue of Liberty and Ellis Island (Lower Manhattan), est. 75.00 USD; hours 09:00-17:00
+
+Cost estimate
+  Stay: 640.00 USD  (2 room x 1 night(s) x 320)
+  Food: 510.00 USD  (3 traveler(s) x 2 day(s) x 85)
+  Local transport: 72.00 USD  (3 x 2 day(s) x 12)
+  Activity: 9/11 Memorial Plaza: 0.00 USD  (3 x 0)
+  Activity: Tenement Museum Tour: 90.00 USD  (3 x 30)
+  Activity: Grand Central Terminal Tour: 0.00 USD  (3 x 0)
+  Activity: Statue of Liberty and Ellis Island: 75.00 USD  (3 x 25)
+  TOTAL: 1387.00 USD  (budget 1500.00)
+
+Validation
+  [WARNING] Day 1: opening hours for '9/11 Memorial Plaza' are unknown. Verify before going.
+  [WARNING] Estimate uses 92% of the budget; little buffer for price changes.
